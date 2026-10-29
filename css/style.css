@@ -1,0 +1,206 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:18px;
+    color: #2a968d;
+
+      background-image: url ("https://cdn.wallpapersafari.com/56/12/632jaz.jpg");
+    background-size: cover;          
+    background-repeat: no-repeat;    
+    background-position: center;    
+}
+
+
+h1{
+    font-size:40px;
+    color:#51ad70;
+    margin: 20px 0 10px 0;
+
+}
+ h3{
+    front-size:28px;
+    color:rgb(58, 114, 46);
+    margin: 15px 0 10px;
+ }
+
+ section{
+    background: #44186d;
+    width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+
+ }
+ img{
+    display: block;
+    width: 100%;
+
+ }
+ .foto-perfil{
+    width: 220px;
+    height: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius:50%;
+ }
+ 
+nav{
+    background: #216d21;
+    padding: 15px 20px;
+    margin:0;
+}
+
+
+
+
+ 
+.menu-link{
+    display: inline-block;
+    font-size: 18px;
+    margin: 0 10px 0 0;
+    background: #1d1f20 ;
+    padding: 10px 20px;
+    color: aquamarine;
+}
+
+p{
+    font-size: 18px;
+    margin: 10 px 0;
+}
+
+ul{
+    margin: 10 px 0;
+    padding:  0 0 25px;
+}
+
+li{
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+ol{
+    margin:10px;
+    padding: 0 0 0 25px;
+}
+
+a{
+    color:rgb(104, 56, 40);
+}
+
+fonter{
+    background:#0a5542;
+    color: #1d1f20;
+    font-size:16px;
+    margin: 40px 0 0 0;
+    padding: 25px 20px;
+}
+
+.rodape-texto{
+    color: #ffd166;
+    font-size: 16px;
+    margin: 5px 15px 5px 0;
+}
+
+.rodape-link{
+    display: inline-block;
+    color: #37287a;
+    font-size:16px;
+    margin: 5px 15px 5px 0;
+}
+
+.frase-destaque{
+    background: #105828
+    color: #333;
+    font-size:24px;
+    marign:25px;
+    padding: 20px;
+}
+
+.cartao-habilidade{
+    display:inline-block;
+    width: 180;
+    background: #353c5c;
+    color:rgb(14, 139, 108);
+    margin: 10px 10px 10px 0;
+    padding:15px;
+}
+
+.botao{
+    display: inline-block;
+    background: #1d1f20;
+    color: #e8ecff;
+    font-size: 10px;
+    margin: 10px 10px 10px 0;
+    padding: 12px 25px;
+}
+
+
+.botao-enviar{
+    display:block;
+    background: red;
+    color: rgb(65, 21, 21)
+    font-size: 10px;
+    margin: 20px 0 0 0;
+    padding: 14px 30px;
+}
+
+.formulario{
+    background: rgb(82, 33, 33)
+    margin:20px 0;
+    padding: 25px;
+}
+
+.campo-formulario{
+    display: block;
+    width:90%;
+    font-size: 16px;
+    color: black;
+    background: rgb(88, 57, 117);
+    margin: 8px 0 18px 0;
+    padding: 10px;
+}
+
+.rotulo-campo{
+    color: blue;
+    font-size: 17px;
+    margin: 10px 0 0 0;
+}
+
+.lista-campo{
+    color:#216d21
+    font-size: 17px;
+    padding: 0 0 25px;
+}
+
+.texto-secundario{
+    color:#666;
+    font-size: 16px;
+}
+
+#apresentação{
+    background: rgb(66, 23, 102)
+}
+
+#habilidades{
+    background:rgb(255, 255, 255)
+}
+
+#trajetoria{
+    background: rgb(107, 14, 14)
+}
+
+#projetos{
+    background:white
+}
+
+#secao-formulario{
+background: white
+
+}
+
+#secao-redes{
+    background: rgb(78, 23, 23)
+}
+
+#titulo-principal{
+    color: rgb(26, 129, 40);
+    font-size: 44px;
+}
