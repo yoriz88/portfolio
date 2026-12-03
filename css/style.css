@@ -10,14 +10,25 @@
 }
 
 :root {
-    --background: #0b1120;
-    --surface: #111c32;
-    --surface-light: #172554;
-    --primary: #3b82f6;
-    --primary-hover: #2563eb;
-    --text: #e2e8f0;
-    --text-muted: #94a3b8;
-    --white: #ffffff;
+    --background: #101B13;
+    --surface: #17271B;
+    --surface-light: #263D2A;
+
+    --primary: #3D633F;
+    --primary-hover: #527A4B;
+
+    --title-color: #527A4B;
+
+    /* TEXTOS FORA DOS CARDS */
+    --text: #263B29;
+    --text-muted: #304631;
+
+    /* TEXTOS DENTRO DOS CARDS */
+    --card-text: #E0E8DD;
+    --card-text-muted: #A4B3A1;
+
+    --white: #FFFFFF;
+    --border: rgba(165, 190, 155, 0.14);
 }
 
 html {
@@ -49,8 +60,8 @@ a {
 ========================= */
 
 header {
-    background-color: rgba(11, 17, 32, 0.95);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: rgba(12, 24, 15, 0.96);
+    border-bottom: 1px solid var(--border);
 }
 
 .navbar {
@@ -68,7 +79,7 @@ header {
 }
 
 .logo span {
-    color: var(--primary);
+    color: var(--primary-hover);
 }
 
 .nav-links {
@@ -78,7 +89,7 @@ header {
 }
 
 .menu-link {
-    color: var(--text-muted);
+    color: #C2D2BD;
     padding: 10px 16px;
     border-radius: 8px;
     transition: 0.3s;
@@ -87,7 +98,7 @@ header {
 
 .menu-link:hover,
 .menu-link.active {
-    color: var(--white);
+    color: #FFFFFF;
     background-color: var(--surface-light);
 }
 
@@ -111,14 +122,17 @@ header {
 
 .tag {
     display: inline-block;
-    color: #60a5fa;
-    background-color: rgba(59, 130, 246, 0.12);
+    color: #A8C99D;
+    background-color: rgba(45, 83, 48, 0.85);
+    border: 1px solid rgba(130, 170, 115, 0.2);
     padding: 7px 15px;
     border-radius: 30px;
     font-size: 13px;
     font-weight: bold;
     margin-bottom: 25px;
 }
+
+/* TÍTULOS GRANDES */
 
 .hero h1,
 .page-heading h1 {
@@ -130,8 +144,10 @@ header {
 
 .hero h1 span,
 .page-heading h1 span {
-    color: var(--primary);
+    color: var(--title-color);
 }
+
+/* TEXTOS FORA DOS CARDS */
 
 .hero h2 {
     font-size: 21px;
@@ -141,7 +157,7 @@ header {
 }
 
 .hero p {
-    color: var(--text-muted);
+    color: var(--text);
     max-width: 550px;
     margin-bottom: 30px;
 }
@@ -151,6 +167,10 @@ header {
     flex-wrap: wrap;
     gap: 15px;
 }
+
+/* =========================
+   BOTÕES
+========================= */
 
 .btn {
     display: inline-block;
@@ -163,22 +183,29 @@ header {
 .btn-primary {
     background-color: var(--primary);
     color: var(--white);
+    border: 1px solid var(--primary);
 }
 
 .btn-primary:hover {
     background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
     transform: translateY(-3px);
 }
 
 .btn-outline {
-    border: 1px solid #334155;
-    color: var(--text);
+    border: 1px solid #526B51;
+    color: #E0E8DD;
+    background-color: rgba(20, 37, 25, 0.85);
 }
 
 .btn-outline:hover {
-    border-color: var(--primary);
-    color: #60a5fa;
+    border-color: var(--primary-hover);
+    color: #FFFFFF;
 }
+
+/* =========================
+   FOTO DE PERFIL
+========================= */
 
 .hero-image {
     flex: 0 0 300px;
@@ -192,7 +219,7 @@ header {
     object-fit: cover;
     border-radius: 20px;
     border: 3px solid var(--primary);
-    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.45);
 }
 
 /* =========================
@@ -207,8 +234,8 @@ header {
 }
 
 .highlight-card {
-    background-color: var(--surface);
-    border: 1px solid rgba(255, 255, 255, 0.07);
+    background-color: rgba(19, 36, 23, 0.97);
+    border: 1px solid var(--border);
     border-radius: 14px;
     padding: 28px;
     transition: 0.3s;
@@ -216,25 +243,31 @@ header {
 
 .highlight-card:hover {
     transform: translateY(-5px);
-    border-color: var(--primary);
+    border-color: var(--primary-hover);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
 
 .highlight-card h3 {
-    color: var(--white);
+    color: var(--title-color);
     font-size: 20px;
     margin-bottom: 12px;
 }
 
 .highlight-card p {
-    color: var(--text-muted);
+    color: var(--card-text-muted);
     font-size: 15px;
     margin-bottom: 18px;
 }
 
 .highlight-card a {
-    color: #60a5fa;
+    color: #A5C895;
     font-weight: bold;
     font-size: 14px;
+    transition: 0.3s;
+}
+
+.highlight-card a:hover {
+    color: #D0E5C5;
 }
 
 /* =========================
@@ -251,28 +284,33 @@ header {
 }
 
 .page-heading p {
-    color: var(--text-muted);
+    color: var(--text);
     max-width: 600px;
 }
+
+/* =========================
+   CARDS INTERNOS
+========================= */
 
 .about-card,
 .contact-card {
     background-color: var(--surface);
-    border: 1px solid rgba(255, 255, 255, 0.07);
+    border: 1px solid var(--border);
     border-radius: 14px;
     padding: 30px;
     margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
 .about-card h2,
 .contact-card h2 {
-    color: var(--white);
+    color: var(--title-color);
     font-size: 23px;
     margin-bottom: 18px;
 }
 
 .about-card p {
-    color: var(--text-muted);
+    color: var(--card-text-muted);
     margin-bottom: 12px;
 }
 
@@ -282,7 +320,7 @@ header {
 
 .contact-item {
     padding: 18px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid var(--border);
 }
 
 .contact-item:last-child {
@@ -290,13 +328,13 @@ header {
 }
 
 .contact-item h3 {
-    color: #60a5fa;
+    color: var(--title-color);
     font-size: 17px;
     margin-bottom: 5px;
 }
 
 .contact-item p {
-    color: var(--text-muted);
+    color: var(--card-text-muted);
 }
 
 /* =========================
@@ -304,11 +342,21 @@ header {
 ========================= */
 
 footer {
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid var(--border);
     padding: 25px 15px;
     text-align: center;
     color: var(--text-muted);
     font-size: 13px;
+    background-color: rgba(12, 24, 15, 0.85);
+}
+
+/* =========================
+   ACESSIBILIDADE
+========================= */
+
+a:focus-visible {
+    outline: 2px solid #A5C895;
+    outline-offset: 4px;
 }
 
 /* =========================
@@ -376,7 +424,6 @@ footer {
     .page-content {
         padding-top: 45px;
     }
-
 }
 
 @media (max-width: 400px) {
@@ -394,5 +441,4 @@ footer {
     .contact-card {
         padding: 22px;
     }
-
 }
