@@ -442,3 +442,14 @@ a:focus-visible {
         padding: 22px;
     }
 }
+
+#meuCarrossel {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+#meuCarrossel img {
+    width: 100%;
+    height: 850px;
+    object-fit: cover;
+}
